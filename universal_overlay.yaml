@@ -42,7 +42,7 @@ proxy-groups:
       - 狮城节点
       - 德国节点
       - 马来节点
-- 西班牙节点
+      - 西班牙节点
 
   - name: AI分流
     type: select
