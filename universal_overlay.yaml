@@ -16,6 +16,7 @@ proxy-groups:
       - 德国节点
       - 英国节点
       - 狮城节点
+      - 西班牙节点
 
   - name: 国际媒体
     type: select
@@ -29,6 +30,7 @@ proxy-groups:
       - 英国节点
       - 狮城节点
       - 马来节点
+      - 西班牙节点
 
   - name: Emby服务
     type: select
@@ -40,12 +42,15 @@ proxy-groups:
       - 狮城节点
       - 德国节点
       - 马来节点
+- 西班牙节点
 
   - name: AI分流
     type: select
     proxies:
       - 美国家宽
       - 美国节点
+      - 英国节点
+      - 西班牙节点
       - 自动选择
 
   - name: 社交链路
@@ -53,12 +58,9 @@ proxy-groups:
     proxies:
       - 自动选择
       - 香港节点
+      - 狮城节点
       - 美国家宽
       - 美国节点
-      - 日本节点
-      - 德国节点
-      - 英国节点
-      - 狮城节点
 
   - name: 自动选择
     type: url-test
