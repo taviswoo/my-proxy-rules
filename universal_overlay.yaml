@@ -155,6 +155,17 @@ proxy-groups:
     tolerance: 100
     lazy: true
 
+  - name: 西班牙节点
+    type: url-test
+    include-all: true
+    use:
+      - Airport
+    filter: "西班牙|西国|ES|Spain|(?i)Spanish"
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 100
+    lazy: true
+    
 rule-providers:
   Youtube:
     type: http
