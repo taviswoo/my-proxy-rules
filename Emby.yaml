@@ -34,6 +34,10 @@ DOMAIN,us4.staryuki.me
 DOMAIN-SUFFIX,wenjian.de
 #非越
 DOMAIN-SUFFIX,sfcj.org
+#飞跃彩虹
+DOMAIN-SUFFIX,feiyue.lol
+#飞喵
+DOMAIN-SUFFIX,meowfly.de
 #LILY
 DOMAIN-SUFFIX,lilyemby.com
 #予初
@@ -42,6 +46,12 @@ DOMAIN,yuchu.tv
 DOMAIN,ccemby.eu.org
 #PAUL
 DOMAIN-SUFFIX,imetyou.top
+#西瓜
+DOMAIN-SUFFIX,chilledmelon.com
+#月饼
+DOMAIN,emby.my
+
+
 
 #音乐
 #南瓜
