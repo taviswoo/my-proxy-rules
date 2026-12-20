@@ -32,6 +32,10 @@ DOMAIN,us3.staryuki.me
 DOMAIN,us4.staryuki.me
 #稳健
 DOMAIN-SUFFIX,wenjian.de
+#非越
+DOMAIN-SUFFIX,sfcj.org
+#LILY
+DOMAIN-SUFFIX,lilyemby.com
 #予初
 DOMAIN,yuchu.tv
 #CC
