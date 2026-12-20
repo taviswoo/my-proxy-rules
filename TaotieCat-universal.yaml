@@ -257,7 +257,7 @@ rule-providers:
   Emby:
     type: http
     behavior: classical
-    url: https://raw.githubusercontent.com/taviswoo/my-proxy-rules/refs/heads/main/proxy-rules.list
+    url: https://raw.githubusercontent.com/taviswoo/my-proxy-rules/refs/heads/main/Emby.yaml
     path: ./rules/Emby.list
     interval: 86400
 
@@ -411,7 +411,7 @@ rule-providers:
 rules:
   - RULE-SET,Lan,DIRECT
 
-  - DOMAIN-SUFFIX,lilyemby.com,Emby服务
+  - DOMAIN-SUFFIX,lily.com,Emby服务
   - DOMAIN,mini.jmsuper.com,Emby服务
   - DOMAIN-SUFFIX,sfcj.org,Emby服务
   - DOMAIN-SUFFIX,feiyue.lol,Emby服务
