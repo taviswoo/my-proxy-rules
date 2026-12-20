@@ -1,5 +1,3 @@
-#KFC
-DOMAIN,cloudflare.v50.su
 #Misty
 DOMAIN-SUFFIX,misty.cx
 DOMAIN,misty.cx
@@ -7,11 +5,13 @@ DOMAIN,misty.cx
 DOMAIN,cf.emby.org
 #卷毛鼠
 DOMAIN-SUFFIX,jmsuper.com
-#MEFUN
-DOMAIN,cfptv.ii00.cc
-DOMAIN,cfgtv.ii00.cc
+#SNTP
+DOMAIN-SUFFIX,cn2gias.uk
+#NYA
+DOMAIN-SUFFIX,bangumi.ca
+#DOUBAN
+DOMAIN,onatoshi.114514.quest
 #墨云阁
-DOMAIN,myg.mobaiemby.site
 DOMAIN-SUFFIX, mobaiemby.site
 #二次元
 DOMAIN,media.nijigem.by
@@ -20,7 +20,7 @@ DOMAIN-SUFFIX,frre.me
 #肥牛
 DOMAIN-SUFFIX,feiniu.lol
 #Youno
-DOMAIN,emby.younoyes.com
+DOMAIN-SUFFIX,younoyes.com
 #HDX
 DOMAIN-SUFFIX,bili.rip
 #土匪
@@ -30,6 +30,8 @@ DOMAIN,tufei.de
 DOMAIN,de2.staryuki.me
 DOMAIN,us3.staryuki.me
 DOMAIN,us4.staryuki.me
+#稳健
+DOMAIN-SUFFIX,wenjian.de
 #予初
 DOMAIN,yuchu.tv
 #CC
