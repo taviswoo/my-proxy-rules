@@ -156,41 +156,20 @@ proxy-groups:
     lazy: true
 
 rule-providers:
-  OpenAi:
+  GlobalAi:
     type: http
     behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml
-    path: ./rules/OpenAi.yaml
+    url: https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/global.yaml
+    path: ./rules/GlobalAi.yaml
     interval: 86400
-
-  Claude:
+    
+  CNAi:
     type: http
     behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.yaml
-    path: ./rules/Claude.yaml
+    url: https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/cn.yaml
+    path: ./rules/CNAi.yaml
     interval: 86400
-
-  Gemini:
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/refs/heads/main/Gemini/Gemini.yaml
-    path: ./rules/Gemini.yaml
-    interval: 86400
-
-  Copilot:
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/refs/heads/main/Copilot/Copilot.yaml
-    path: ./rules/Copilot.yaml
-    interval: 86400
-
-  BingAI:
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.yaml
-    path: ./rules/BingAI.yaml
-    interval: 86400
-
+    
   Youtube:
     type: http
     behavior: classical
@@ -210,48 +189,6 @@ rule-providers:
     behavior: classical
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMedia/ChinaMedia.yaml
     path: ./rules/ChinaMedia.yaml
-    interval: 86400
-
-  Netflix:
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix.yaml
-    path: ./rules/Netflix.yaml
-    interval: 86400
-
-  Disney:
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.yaml
-    path: ./rules/Disney.yaml
-    interval: 86400
-
-  HBO:
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO.yaml
-    path: ./rules/HBO.yaml
-    interval: 86400
-
-  Hulu:
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Hulu/Hulu.yaml
-    path: ./rules/Hulu.yaml
-    interval: 86400
-
-  PrimeVideo:
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PrimeVideo/PrimeVideo.yaml
-    path: ./rules/PrimeVideo.yaml
-    interval: 86400
-
-  Spotify:
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml
-    path: ./rules/Spotify.yaml
     interval: 86400
 
   Emby:
@@ -411,40 +348,6 @@ rule-providers:
 rules:
   - RULE-SET,Lan,DIRECT
 
-  - DOMAIN-SUFFIX,lily.com,Emby服务
-  - DOMAIN,mini.jmsuper.com,Emby服务
-  - DOMAIN-SUFFIX,sfcj.org,Emby服务
-  - DOMAIN-SUFFIX,feiyue.lol,Emby服务
-  - DOMAIN-SUFFIX,wenjian.de,Emby服务
-  - DOMAIN-SUFFIX,jingzhe.pro,Emby服务
-  - DOMAIN,c1.staryuki.me,DIRECT
-  - DOMAIN,c2.staryuki.me,DIRECT
-  - DOMAIN,de2.staryuki.me,Emby服务
-  - DOMAIN,us3.staryuki.me,Emby服务
-  - DOMAIN,us4.staryuki.me,Emby服务
-  - DOMAIN,lite.cn2gias.uk,Emby服务
-  - DOMAIN,cf.emby.org,Emby服务
-  - DOMAIN,cf.xmsl.org,Emby服务
-  - DOMAIN-SUFFIX,emby.org,Emby服务
-  - DOMAIN-SUFFIX,jmsuper.com,Emby服务
-  - DOMAIN-SUFFIX,once.im,DIRECT
-  - DOMAIN,cfptv.ii00.cc,Emby服务
-  - DOMAIN,cfgtv.ii00.cc,Emby服务
-  - DOMAIN-SUFFIX,mobaiemby.site,Emby服务
-  - DOMAIN,media.nijigem.by,Emby服务
-  - DOMAIN-SUFFIX,feiniu.lol,Emby服务
-  - DOMAIN,us.younoyes.com,DIRECT
-  - DOMAIN,jp.younoyes.com,DIRECT
-  - DOMAIN,emby.younoyes.com,Emby服务
-  - DOMAIN,a.emby.my,DIRECT
-  - DOMAIN,b.emby.my,Emby服务
-  - DOMAIN,c.emby.my,日本节点
-  - DOMAIN,d.emby.my,美国节点
-  - DOMAIN,vban.xyz,Emby服务
-  - DOMAIN-SUFFIX,bangumi.ca,Emby服务
-  - DOMAIN-SUFFIX,ichinosekotomi.com,Emby服务
-  - DOMAIN,vip.nangua.de,Emby服务
-
   - DOMAIN-SUFFIX,baidu.com,DIRECT
   - DOMAIN-SUFFIX,tampermonkey.net,全球加速
   - DOMAIN-SUFFIX,jsdelivr.com,全球加速
@@ -466,20 +369,11 @@ rules:
   - DOMAIN-SUFFIX,nodeseek.com,全球加速
   - DOMAIN-SUFFIX,equifax.com,美国家宽
 
-  - RULE-SET,OpenAi,AI分流
-  - RULE-SET,Claude,AI分流
-  - RULE-SET,Gemini,AI分流
-  - RULE-SET,BingAI,AI分流
-  - RULE-SET,Copilot,AI分流
+  - RULE-SET,GlobalAi,AI分流
+  - RULE-SET,CNAi,DIRECT
 
-  - RULE-SET,GlobalMedia,国际媒体
   - RULE-SET,Youtube,国际媒体
-  - RULE-SET,Netflix,国际媒体
-  - RULE-SET,Disney,国际媒体
-  - RULE-SET,HBO,国际媒体
-  - RULE-SET,Hulu,国际媒体
-  - RULE-SET,PrimeVideo,国际媒体
-  - RULE-SET,Spotify,国际媒体
+  - RULE-SET,GlobalMedia,国际媒体
   - RULE-SET,ChinaMedia,DIRECT
   - RULE-SET,Emby,Emby服务
 
