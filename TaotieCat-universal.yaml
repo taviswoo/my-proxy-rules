@@ -162,6 +162,15 @@ rule-providers:
     url: https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/clash/global.yaml
     path: ./rules/GlobalAi.yaml
     interval: 86400
+
+  rule-providers:
+  OverseasAI:
+    type: http
+    behavior: classical
+    format: text
+    interval: 86400
+    url: https://raw.githubusercontent.com/viewer12/OverseasAI.list/main/rule/Clash/OverseasAI/OverseasAI.list
+    path: ./ruleset/OverseasAI.list
     
   CNAi:
     type: http
@@ -369,9 +378,8 @@ rules:
   - DOMAIN-SUFFIX,nodeseek.com,全球加速
   - DOMAIN-SUFFIX,equifax.com,美国家宽
 
-  - RULE-SET,GlobalAi,AI分流
-  - RULE-SET,CNAi,DIRECT
-
+  - RULE-SET,OverseasAI,AI分流
+  
   - RULE-SET,Youtube,国际媒体
   - RULE-SET,GlobalMedia,国际媒体
   - RULE-SET,ChinaMedia,DIRECT
@@ -400,4 +408,4 @@ rules:
   - RULE-SET,PayPal,美国家宽
 
   - GEOIP,CN,DIRECT
-  - MATCH,全球加速
+  - MATCH,DIRECT
