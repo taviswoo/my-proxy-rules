@@ -163,7 +163,6 @@ rule-providers:
     path: ./rules/GlobalAi.yaml
     interval: 86400
 
-  rule-providers:
   OverseasAI:
     type: http
     behavior: classical
@@ -377,7 +376,7 @@ rules:
   - DOMAIN-SUFFIX,nodeseek.com,全球加速
   - DOMAIN-SUFFIX,equifax.com,美国家宽
 
-  - RULE-SET,OverseasAI,AI分流
+  - RULE-SET,GlobalAi,AI分流
   - RULE-SET,CNAi,DIRECT
   
   - RULE-SET,Youtube,国际媒体
