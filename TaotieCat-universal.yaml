@@ -167,10 +167,9 @@ rule-providers:
   OverseasAI:
     type: http
     behavior: classical
-    format: text
-    interval: 86400
     url: https://raw.githubusercontent.com/viewer12/OverseasAI.list/main/rule/Clash/OverseasAI/OverseasAI.list
     path: ./ruleset/OverseasAI.list
+    interval: 86400
     
   CNAi:
     type: http
@@ -379,6 +378,7 @@ rules:
   - DOMAIN-SUFFIX,equifax.com,美国家宽
 
   - RULE-SET,OverseasAI,AI分流
+  - RULE-SET,CNAi,DIRECT
   
   - RULE-SET,Youtube,国际媒体
   - RULE-SET,GlobalMedia,国际媒体
