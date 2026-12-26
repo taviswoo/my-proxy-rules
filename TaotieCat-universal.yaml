@@ -407,4 +407,4 @@ rules:
   - RULE-SET,PayPal,美国家宽
 
   - GEOIP,CN,DIRECT
-  - MATCH,DIRECT
+  - MATCH,全球加速
